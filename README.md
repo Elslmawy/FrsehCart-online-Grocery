@@ -178,22 +178,3 @@ npm run build
 
 ---
 
-## 🌐 Deployment
-
-### GitHub Pages (Automated via GitHub Actions)
-This project is configured with automated deployment to **GitHub Pages** via `.github/workflows/deploy.yml`.
-- Builds static export (`output: export`) with `generateStaticParams()`.
-- Automatically deploys on every push to `main`.
-
----
-
-## 👨‍💻 Author
-
-**Ahmed Elslmawy**
-- GitHub: [@Elslmawy](https://github.com/Elslmawy)
-- Project Repository: [FrsehCart-online-Grocery](https://github.com/Elslmawy/FrsehCart-online-Grocery)
-
----
-
-## 📄 License
-This project is licensed under the [MIT License](LICENSE).
