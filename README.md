@@ -4,14 +4,14 @@
 
 **A blazing-fast, responsive, production-ready E-Commerce platform built with Next.js 16 (App Router), React 19, and Tailwind CSS v4.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=github)](https://elslmawy.github.io/FrsehCart-online-Grocery/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://frseh-cart-online-grocery.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-16.4-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178c6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-[🌐 View Live Demo](https://elslmawy.github.io/FrsehCart-online-Grocery/) • [Report Bug](https://github.com/Elslmawy/FrsehCart-online-Grocery/issues) • [Request Feature](https://github.com/Elslmawy/FrsehCart-online-Grocery/issues)
+[🌐 View Live Demo (Vercel)](https://frseh-cart-online-grocery.vercel.app) • [Report Bug](https://github.com/Elslmawy/FrsehCart-online-Grocery/issues) • [Request Feature](https://github.com/Elslmawy/FrsehCart-online-Grocery/issues)
 
 </div>
 
